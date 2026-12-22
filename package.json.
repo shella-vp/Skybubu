@@ -1,0 +1,9 @@
+{
+  "name": "skybubu",
+  "version": "1.0.0",
+  "description": "Skybubu Discord Voice Bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  }
+}
